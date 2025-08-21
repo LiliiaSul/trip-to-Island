@@ -2,6 +2,7 @@
     --text-color: rgb(255, 255, 255);
     --text-accent-color: rgb(44, 44, 44);
     --extra-color: rgb(0, 168, 210);
+    --hover-color: rgb(164, 164, 164);
     --map-card-width: 240px;
     --map-card-height: 256px;
     --map-card-circle: 75px;
@@ -751,7 +752,7 @@ span.day {
 }
 
 .program-btn:hover svg path {
-    stroke: #a4a4a4;
+    stroke: var(--hover-color);
 }
 
 .program-btn:first-child {
@@ -808,6 +809,15 @@ span.day {
     height: 46px;
     border: 1px solid var(--text-accent-color);
     background: transparent;
+    transition: 0.3s ease;
+}
+
+.reviews-btn:hover svg path {
+    stroke: var(--hover-color);
+}
+
+.reviews-btn:hover {
+    border-color: var(--hover-color);
 }
 
 .reviews-image {
