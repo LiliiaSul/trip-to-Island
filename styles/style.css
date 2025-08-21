@@ -747,6 +747,11 @@ span.day {
     border: 1px solid var(--text-color);
     background: transparent;
     cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.program-btn:hover svg path {
+    stroke: #a4a4a4;
 }
 
 .program-btn:first-child {
