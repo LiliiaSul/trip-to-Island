@@ -256,6 +256,11 @@
 
     .header {
         padding-bottom: 21px;
+        padding-top: 30px;
+        position: sticky;
+        top: 0;
+        background: var(--text-color);
+        z-index: 999;
     }
 
     .main {
@@ -537,6 +542,12 @@
     .reasons-map-mobile {
         margin-left: -133%;
         width: 300%;
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .btn-up:hover {
+        background-color: var(--hover-color);
     }
 }
 

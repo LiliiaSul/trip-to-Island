@@ -12,7 +12,7 @@ $(document).ready(function () {
     });
 
 
-    function createSlider(slideClass, prevButtonClass, nextButtonClass, imagesClass, containerClass){
+    function createSlider(slideClass, prevButtonClass, nextButtonClass, imagesClass, containerClass) {
 
         const slideCount = $(imagesClass).length;
         let currentIndex = 0;
@@ -44,7 +44,6 @@ $(document).ready(function () {
 
     createSlider('.reviews-info', '.reviews-btn-prev', '.reviews-btn-next',
         '.reviews-image', '.reviews');
-
 
 
     const desktopSwiper = new Swiper('.gallery-swiper-desktop', {
@@ -79,7 +78,6 @@ $(document).ready(function () {
     $('.mobile-pagination .gallery-pagination-next').click(() => {
         mobileSwiper.slideNext();
     });
-
 
 
     $('.image-popup-vertical-fit').magnificPopup({
@@ -182,5 +180,29 @@ $(document).ready(function () {
     $('.menu *').click(function () {
         menu.removeClass('open');
     })
+
+    const btnUp = {
+        el: $('.btn-up'),
+        show() {
+            this.el.removeClass('btn-up-hide');
+        },
+        hide() {
+            this.el.addClass('btn-up-hide');
+        },
+        addEventListener() {
+            $(window).on('scroll', () => {
+                const scrollY = window.scrollY || document.documentElement.scrollTop;
+                scrollY > 2000 ? this.show() : this.hide();
+            });
+            $('.btn-up').click(function () {
+                window.scrollTo({
+                    top: 0,
+                    left: 0,
+                    behavior: "smooth"
+                });
+            })
+        }
+    }
+    btnUp.addEventListener();
 
 });

@@ -2,7 +2,7 @@
     --text-color: rgb(255, 255, 255);
     --text-accent-color: rgb(44, 44, 44);
     --extra-color: rgb(0, 168, 210);
-    --hover-color: rgb(164, 164, 164);
+    --hover-color: rgb(122, 122, 122);
     --map-card-width: 240px;
     --map-card-height: 256px;
     --map-card-circle: 75px;
@@ -1081,6 +1081,35 @@ input[type="radio"]:checked + label {
     border-color: red !important;
     margin-bottom: 10px !important;
 }
+
+.btn-up {
+    position: fixed;
+    background-color: var(--extra-color);
+    right: 20px;
+    bottom: 20px;
+    cursor: pointer;
+    border-radius: 22px;
+    width: 44px;
+    height: 44px;
+}
+
+.btn-up:before {
+    content: '';
+    position: absolute;
+    text-align: center;
+    width: 20px;
+    height: 20px;
+    left: 12px;
+    top: 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 17V4M3 10l7-7 7 7'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.btn-up-hide {
+    display: none;
+}
+
+
+
 
 
 
