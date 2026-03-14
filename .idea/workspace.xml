@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="49d2acd7-b3b1-4ac0-8ed4-2beb0d8221b1" name="Changes" comment="Added scroll to the top button&#10;Made header sticky">
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/ls/Documents/projects/tripToIsland" value="3165J6hw9ARdZW99fCTSslN8gmh" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3165J6hw9ARdZW99fCTSslN8gmh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/ls/Documents/projects/tripToIsland/assets&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets" />
+      <recent name="$PROJECT_DIR$/scripts" />
+      <recent name="$PROJECT_DIR$/styles" />
+      <recent name="$PROJECT_DIR$/fonts" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-WS-252.28238.10" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="49d2acd7-b3b1-4ac0-8ed4-2beb0d8221b1" name="Changes" comment="" />
+      <created>1754831606541</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754831606541</updated>
+      <workItem from="1754831607761" duration="7355000" />
+      <workItem from="1754842289671" duration="41276000" />
+      <workItem from="1754981137547" duration="51401000" />
+      <workItem from="1755155160805" duration="14006000" />
+      <workItem from="1755241266644" duration="22166000" />
+      <workItem from="1755415432852" duration="49043000" />
+      <workItem from="1755586944275" duration="23582000" />
+      <workItem from="1755674326207" duration="2550000" />
+      <workItem from="1755715040413" duration="328000" />
+      <workItem from="1755715400499" duration="1328000" />
+      <workItem from="1755788552197" duration="6944000" />
+      <workItem from="1755950953643" duration="193000" />
+      <workItem from="1756193789081" duration="600000" />
+      <workItem from="1761729828645" duration="613000" />
+      <workItem from="1771919248118" duration="270000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1755675328501</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755675328501</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Changed images styles in .gallery-swiper-mobile .swiper-slide img">
+      <option name="closed" value="true" />
+      <created>1755716693719</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1755716693719</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Added hover effect on buttons in tour program section">
+      <option name="closed" value="true" />
+      <created>1755789480146</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1755789480146</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Added hover effect on buttons in reviews section">
+      <option name="closed" value="true" />
+      <created>1755789990538</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1755789990538</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Added scroll to the top button&#10;Made header sticky">
+      <option name="closed" value="true" />
+      <created>1755849231550</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1755849231550</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <MESSAGE value="Changed images styles in .gallery-swiper-mobile .swiper-slide img" />
+    <MESSAGE value="Added hover effect on buttons in tour program section" />
+    <MESSAGE value="Added hover effect on buttons in reviews section" />
+    <MESSAGE value="Added scroll to the top button&#10;Made header sticky" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added scroll to the top button&#10;Made header sticky" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
